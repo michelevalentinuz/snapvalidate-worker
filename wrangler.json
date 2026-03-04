@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "snapvalidate-worker",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "83ca801f-c5ae-4159-8897-7048bafe264b",
+			"database_name": "snapvalidate-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
